@@ -441,7 +441,7 @@
 
         </div>
 
-        <!-- Другие секции (заглушки) -->
+        <!-- Другие секции (заглушки)
         <div id="reference-section" class="card section-content" style="display: none;">
             <div class="card-header">
                 <h2>Справочные материалы</h2>
@@ -449,6 +449,9 @@
             </div>
             <p>Раздел в разработке...</p>
         </div>
+         -->
+
+        <!-- План -->
 
         <div id="plan-section" class="card section-content" style="display: none;">
             <div class="card-header">
@@ -457,24 +460,89 @@
             </div>
             <p>Раздел в разработке...</p>
         </div>
-
+        
+<!-- Бюджет -->
         <div id="budget-section" class="card section-content" style="display: none;">
             <div class="card-header">
                 <h2>Бюджет</h2>
+                <hr>
                 <div class="status">Заполнено 0%</div>
             </div>
+            <hr>
+            <h3>Распределение средств</h3>
+            <div class="budget-summary">
+                <div class="budget-summary-header">
+                    <p></p>
+                    <p>2026</p>
+                    <p>Итого</p>
+                </div>
+                <div class="budget-summary-row">
+                    <p>Общая сумма</p>
+                    <p>0</p>
+                    <p>0,00</p>
+                </div>
+                <div class="budget-summary-row">
+                    <p>Софинансирование</p>
+                    <p>0</p>
+                    <p>0,00</p>
+                </div>
+                <div class="budget-summary-row">
+                    <p>Привлеченные средства</p>
+                    <p>0</p>
+                    <p>0,00</p>
+                </div>
+                <div class="budget-summary-row">
+                    <p>Собственные средства</p>
+                    <p>0</p>
+                    <p>0,00</p>
+                </div>
+                <div class="budget-summary-row">
+                    <p>Запрашиваемая сумма</p>
+                    <p>0</p>
+                    <p>0,00</p>
+                </div>
+            </div>
+            <div class="budget-summary-container">
+                <div class="budget-summary-header">
+                    <p>2026</p>
+                </div>
+                <div class="budget-summary-content">
+                    <div class="budget-summary-item">
+                        <p>Общая сумма</p>
+                        <p>0 ₽</p>
+                    </div>
+                    <div class="budget-summary-cofinancing">
+                        <div class="cofinancing-header">
+                            <p>Софинансирование 0 ₽ 0% от общей суммы</p>
+                        </div>
+                        <div class="cofinancing-details">
+                            <div class="cofinancing-item">
+                                <p>Привлеченные средства</p>
+                                <p>0 ₽</p>
+                            </div>
+                            <div class="cofinancing-item">
+                                <p>Собственные средства</p>
+                                <p>0 ₽</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="budget-summary-item">
+                        <p>Запрашиваемая сумма</p>
+                        <p>0 ₽</p>
+                    </div>
+                </div>
+            </div>
             <div class="budget-container">
-
     <table id="budgetTable" class="budget-table">
         <thead>
             <tr>
-                <th>Наименование</th>
-                <th>Цена</th>
-                <th>Кол-во</th>
-                <th>Сумма</th>
-                <th>Привлечённые</th>
-                <th>Собственные</th>
-                <th>Запрашиваемые</th>
+                <th>Наименование расходов</th>
+                <th>Стоимость единицы</th>
+                <th>Количество единиц</th>
+                <th>общая стоимость</th>
+                <th>Привлечённые средства</th>
+                <th>Собственные средства</th>
+                <th>Запрашиваемая сумма</th>
                 <th></th>
             </tr>
         </thead>
@@ -493,7 +561,11 @@
         <div>Запрашиваемая сумма: <span id="totalRequest">0</span></div>
     </div>
 
+
+
 </div>
+</div>
+
         </div>
 
         <div id="requirements-section" class="card section-content" style="display: none;">
