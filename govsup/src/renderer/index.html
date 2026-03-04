@@ -1,0 +1,1730 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>О проекте</title>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="topbar">
+    <div class="logo">Портал предоставления мер финансовой государственной поддержки</div>
+    <div class="nav">
+        <div>Навигатор</div>
+        <div>Техническая поддержка</div>
+        <div>Новости</div>
+        <div>Личный кабинет</div>
+    </div>
+</div>
+
+<div class="info-line">
+    Заявка № 26-09-33-15-02-0005 от 27.02.2026
+</div>
+<!--////////////////////////////////////////////Меню////////////////////////////////////////////-->
+<div class="wrapper">
+
+    <div class="sidebar">
+        <h4 class="active">Заявка</h4>
+        <ul>
+            <li onclick="showSection('reference')">Справочные матриалы</li>
+            <li class="active" onclick="showSection('project')">О проекте</li>
+            <li onclick="showSection('applicant')">Заявитель</li>
+            <li onclick="showSection('plan')">План</li>
+            <li onclick="showSection('budget')">Бюджет</li>
+            <li onclick="showSection('requirements')">Требования к
+                 участнику</li>
+            <li onclick="showSection('recipient')">Данные получателя</li>
+            <li onclick="showSection('submission')">Подача заявки</li>
+        </ul>
+    </div>
+
+
+
+    <div class="content">
+        <!-- Секция "О проекте" -->
+        <div id="project-section" class="card section-content">
+
+            <div class="card-header">
+                <h2>О проекте</h2>
+                <div class="status">Заполнено 0%</div>
+            </div>
+<!--////////////////////////1. Наименование////////////////////////-->
+            <div class="form-group">
+                <label>1. Наименование *</label>
+                <input type="text" placeholder="Введите текст" id="project-name">
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('project-name')">Скопировать</button>
+                </div>
+            </div>
+<!--/////////////////////2. Цель/////////////////////-->
+            <div class="form-group">
+                <label>2. Цель *</label>
+                <textarea placeholder="Введите текст" id="project-goal"></textarea>
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('project-goal')">Скопировать</button>
+                </div>
+            </div>
+<!--/////////////////////3. Задачи/////////////////////-->
+            <div class="form-group">
+                <label>3. Задачи *</label>
+                <textarea placeholder="Введите текст" id="project-tasks"></textarea>
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('project-tasks')">Скопировать</button>
+                </div>
+            </div>
+<!--///////////////////// 4. Даты/////////////////////-->   
+            <div class="row">
+                <div class="col">
+                    <div class="form-group">
+                        <label>4. Дата начала реализации</label>
+                        <input type="date" id="start-date">
+                        <div class="field-actions">
+                            <button class="copy-btn" onclick="copyField('start-date')">Скопировать</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="form-group">
+                        <label>5. Дата окончания реализации</label>
+                        <input type="date" id="end-date">
+                        <div class="field-actions">
+                            <button class="copy-btn" onclick="copyField('end-date')">Скопировать</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+<!--/////////////////////6. Описание/////////////////////-->
+            <div class="form-group">
+                <label>6. Описание</label>
+                <textarea placeholder="Введите текст" id="project-description"></textarea>
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('project-description')">Скопировать</button>
+                </div>
+            </div>
+
+            <!-- Файлы -->
+             <!--/////////////////////Презентация/////////////////////-->
+            <div class="form-group">
+                <div class="file-title">Презентация</div>
+                <div class="file-block" id="presentation-folder">нажмите для выбора</div>
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('presentation-folder')">Скопировать</button>
+                </div>
+            </div>
+
+            <!--/////////////////////7. Актуальность/////////////////////-->
+            <div class="form-group">
+                <label>7. Актуальность</label>
+                <textarea placeholder="Введите текст" id="project-description"></textarea>
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('project-description')">Скопировать</button>
+                </div>
+            </div>
+ <!--/////////////////////Дополнительные документы/////////////////////-->
+            <div class="form-group">
+                <div class="file-title">8.Дополнительные документы</div>
+                <div class="file-block" id="addon-folder">нажмите для выбора</div>
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('addon-folder')">Скопировать</button>
+                </div>
+            </div>
+
+<!--/////////////////////9. Документы в составе заявки/////////////////////-->
+            <div class="form-group">
+                <div class="file-title">9. Документы в составе заявки</div>
+                <div class="file-block" id="application-docs-folder">нажмите для выбора</div>
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('application-docs-folder')">Скопировать</button>
+                </div>
+            </div>
+
+<!-- 
+            <div class="form-group">
+                <div class="file-title">Согласие на обработку персональных данных (п. 2.4.1)</div>
+                <div class="file-block" id="personal-data-consent-folder">нажмите для выбора</div>
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('personal-data-consent-folder')">Скопировать</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <div class="file-title">Документ, подтверждающий полномочия представителя (п. 2.4.2)</div>
+                <div class="file-block" id="authority-folder">нажмите для выбора</div>
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('authority-folder')">Скопировать</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <div class="file-title">Копия документа, удостоверяющего личность</div>
+                <div class="file-block" id="identity-folder"> нажмите для выбора</div>
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('identity-folder')">Скопировать</button>
+                </div>
+            </div>
+ -->
+            
+        </div>
+
+        <!-- Секция "Заявитель" -->
+        <div id="applicant-section" class="card section-content" style="display: none;">
+
+            <div class="card-header">
+                <h2>Заявитель</h2>
+                <div class="status">Заполнено 0%</div>
+            </div>
+
+            <div class="form-group">
+                <label>1. Полное наименование юридического лица *</label>
+                <input type="text" placeholder="Введите наименование организации" id="org-name">
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('org-name')">Скопировать</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>2. Сокращенное наименование юридического лица</label>
+                <input type="text" placeholder="Введите сокращенное наименование" id="org-short-name">
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('org-short-name')">Скопировать</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>3. ОГРН *</label>
+                <input type="text" placeholder="Введите ОГРН" id="ogrn">
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('ogrn')">Скопировать</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>4. ИНН *</label>
+                <input type="text" placeholder="Введите ИНН" id="inn">
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('inn')">Скопировать</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>5. Дата постановки на учет в налоговом органе</label>
+                <input type="date" id="tax-registration-date">
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('tax-registration-date')">Скопировать</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>6. КПП</label>
+                <input type="text" placeholder="Введите КПП" id="kpp">
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('kpp')">Скопировать</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>7. ОКОПФ</label>
+                <select id="okopf" class="form-select">
+                    <option value="">Выберите ОКОПФ</option>
+                    <option value="12300">Общества с ограниченной ответственностью</option>
+                    <option value="12247">Акционерные общества</option>
+                    <option value="12100">Государственные унитарные предприятия</option>
+                    <option value="12400">Некоммерческие организации</option>
+                </select>
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('okopf')">Скопировать</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>8. Наименование по ОКОПФ</label>
+                <input type="text" placeholder="Введите наименование по ОКОПФ" id="okopf-name">
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('okopf-name')">Скопировать</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>9. Дата регистрации юридического лица</label>
+                <input type="date" id="org-registration-date">
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('org-registration-date')">Скопировать</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>10. Местонахождение на территории РФ</label>
+                <input type="text" placeholder="Введите местонахождение" id="location">
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('location')">Скопировать</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>11. Адрес электронной почты организации</label>
+                <input type="email" placeholder="org@example.com" id="org-email">
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('org-email')">Скопировать</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>12. Контактный телефон организации</label>
+                <input type="tel" placeholder="+7 (___) ___-__-__" id="org-phone">
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('org-phone')">Скопировать</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>13. Официальный сайт</label>
+                <input type="url" placeholder="https://example.com" id="org-website">
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('org-website')">Скопировать</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>14. Руководитель организации *</label>
+                <div class="name-inputs">
+                    <div class="name-part">
+                        <label>Фамилия *</label>
+                        <input type="text" id="director-surname" placeholder="Введите фамилию">
+                    </div>
+                    <div class="name-part">
+                        <label>Имя *</label>
+                        <input type="text" id="director-firstname" placeholder="Введите имя">
+                    </div>
+                    <div class="name-part">
+                        <label>Отчество</label>
+                        <div class="patronymic-container">
+                            <input type="text" id="director-patronymic" placeholder="Введите отчество">
+                            <label class="switch">
+                                <input type="checkbox" id="no-patronymic">
+                                <span class="slider round"></span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Должность *</label>
+                    <input type="text" id="director-position" placeholder="Введите должность">
+                    <div class="field-actions">
+                        <button class="copy-btn" onclick="copyField('director-position')">Скопировать</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>15. ИНН руководителя</label>
+                <input type="text" placeholder="Введите ИНН руководителя" id="director-inn">
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('director-inn')">Скопировать</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>16. Основные виды деятельности организации</label>
+                <textarea placeholder="Введите основные виды деятельности" id="main-activities"></textarea>
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('main-activities')">Скопировать</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>17. Данные лиц, имеющих право действовать без доверенности от имени юридического лица</label>
+                <textarea placeholder="Введите данные лиц" id="authorized-persons"></textarea>
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('authorized-persons')">Скопировать</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>18. Контактные данные для направления юридически значимых сообщений и взаимодействия</label>
+                <div class="contact-info-block">
+                    <label>Адрес для направления юридически значимых сообщений</label>
+                    <input type="text" id="legal-address" placeholder="Введите адрес для направления юридически значимых сообщений">
+                </div>
+                <div class="contact-personnel">
+                    <div class="contact-row">
+                        <div class="contact-field">
+                            <label>ФИО</label>
+                            <input type="text" id="contact-fio" placeholder="Введите фамилию, имя, отчество">
+                        </div>
+                        <div class="contact-field">
+                            <label>Должность</label>
+                            <input type="text" id="contact-position" placeholder="Введите должность">
+                        </div>
+                    </div>
+                    <div class="contact-row">
+                        <div class="contact-field">
+                            <label>Телефон</label>
+                            <input type="tel" id="contact-phone" placeholder="+7 (___) ___-__-__">
+                        </div>
+                        <div class="contact-field">
+                            <label>Адрес электронной почты</label>
+                            <input type="email" id="contact-email" placeholder="example@email.com">
+                        </div>
+                    </div>
+                </div>
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyContactData()">Скопировать</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>19. Согласие учредителя юридического лица на участие в отборе и последующем заключении соглашения</label>
+                <div class="file-block" id="founder-consent-file">нажмите для выбора</div>
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('founder-consent-file')">Скопировать</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>20. Дополнительная информация *</label>
+                <div class="checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="consent-to-publish">
+                        <span class="checkmark"></span>
+                        Даю согласие на публикацию (размещение) в информационно-телекоммуникационной сети "Интернет" информации о мне (моей организации), о подаваемом мной (моей организацией) предложении (заявке), иной информации о мне (моей организации), связанной с настоящим отбором и результатом предоставления субсидии.
+                    </label>
+                </div>
+                <div class="checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="no-tax-debt">
+                        <span class="checkmark"></span>
+                        Подтверждаю отсутствие у меня на едином налоговом счете или непревышение размера, определенного пунктом 3 статьи 47 НК РФ, задолженности по уплате налогов, сборов и страховых взносов в бюджеты бюджетной системы Российской Федерации.
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>21. Сотрудники организации</label>
+                <div class="file-title">Загрузите Устав</div>
+                <div class="file-block" id="employees-charter-file">нажмите для выбора</div>
+                <div class="checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="chief-accountant">
+                        <span class="checkmark"></span>
+                        Главный бухгалтер
+                    </label>
+                </div>
+                <div class="checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="sole-executive-body">
+                        <span class="checkmark"></span>
+                        Единоличный исполнительный орган
+                    </label>
+                </div>
+                <div class="checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="collegial-management-body-members">
+                        <span class="checkmark"></span>
+                        Члены коллегиального органа управления
+                    </label>
+                </div>
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('employees-charter-file')">Скопировать</button>
+                </div>
+            </div>
+
+            <!-- Сведения из ЕГРЮЛ -->
+            <div class="form-group">
+                <div class="file-title">Сведения из ЕГРЮЛ</div>
+                <div class="file-block" id="egrul-folder">нажмите для выбора</div>
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('egrul-folder')">Скопировать</button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Другие секции (заглушки) -->
+        <div id="reference-section" class="card section-content" style="display: none;">
+            <div class="card-header">
+                <h2>Справочные материалы</h2>
+                <div class="status">Заполнено 0%</div>
+            </div>
+            <p>Раздел в разработке...</p>
+        </div>
+
+        <div id="plan-section" class="card section-content" style="display: none;">
+            <div class="card-header">
+                <h2>План</h2>
+                <div class="status">Заполнено 0%</div>
+            </div>
+            <p>Раздел в разработке...</p>
+        </div>
+
+        <div id="budget-section" class="card section-content" style="display: none;">
+            <div class="card-header">
+                <h2>Бюджет</h2>
+                <div class="status">Заполнено 0%</div>
+            </div>
+
+            <!-- Распределение средств -->
+            <div class="budget-section">
+                <h3>Распределение средств</h3>
+                <div class="funds-distribution">
+                    <div class="year-selector">
+                        <label>Год:</label>
+                        <select id="budget-year">
+                            <option value="2026">2026</option>
+                        </select>
+                    </div>
+                    
+                    <div class="funds-table">
+                        <div class="funds-row">
+                            <div class="funds-label">Общая сумма</div>
+                            <div class="funds-value">0.00</div>
+                        </div>
+                        <div class="funds-row">
+                            <div class="funds-label">Софинансирование</div>
+                            <div class="funds-value">0.00</div>
+                        </div>
+                        <div class="funds-row">
+                            <div class="funds-label">Привлеченные средства</div>
+                            <div class="funds-value">0.00</div>
+                        </div>
+                        <div class="funds-row">
+                            <div class="funds-label">Собственные средства</div>
+                            <div class="funds-value">0.00</div>
+                        </div>
+                        <div class="funds-row">
+                            <div class="funds-label">Запрашиваемая сумма</div>
+                            <div class="funds-value">0.00</div>
+                        </div>
+                    </div>
+
+                    <div class="funds-cards">
+                        <div class="fund-card">
+                            <div class="fund-title">Общая сумма</div>
+                            <div class="fund-amount">0 ₽</div>
+                        </div>
+                        <div class="fund-card">
+                            <div class="fund-title">Привлеченные средства</div>
+                            <div class="fund-amount">0 ₽</div>
+                        </div>
+                        <div class="fund-card">
+                            <div class="fund-title">Собственные средства</div>
+                            <div class="fund-amount">0 ₽</div>
+                        </div>
+                        <div class="fund-card">
+                            <div class="fund-title">Софинансирование</div>
+                            <div class="fund-amount">0 ₽</div>
+                            <div class="fund-percentage">0% от общей суммы</div>
+                        </div>
+                        <div class="fund-card">
+                            <div class="fund-title">Запрашиваемая сумма</div>
+                            <div class="fund-amount">0 ₽</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Объем запрашиваемых средств -->
+            <div class="budget-section">
+                <h3>Объем запрашиваемых средств</h3>
+                <div class="requested-funds">
+                    <div class="funds-table-container">
+                        <table class="funds-table">
+                            <thead>
+                                <tr>
+                                    <th>Наименование расходов</th>
+                                    <th>Стоимость единицы</th>
+                                    <th>Количество единиц</th>
+                                    <th>Общая стоимость</th>
+                                    <th colspan="2">Софинансирование</th>
+                                    <th>Запрашиваемая сумма</th>
+                                </tr>
+                                <tr>
+                                    <th></th>
+                                    <th></th>
+                                    <th></th>
+                                    <th></th>
+                                    <th>Привлеченные средства</th>
+                                    <th>Собственные средства</th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+                            <tbody id="funds-table-body">
+                                <!-- Динамически добавляемые строки -->
+                            </tbody>
+                        </table>
+                    </div>
+                    <button class="add-btn" onclick="addFundRow()">Добавить</button>
+                </div>
+            </div>
+
+            <!-- Дополнительные документы -->
+            <div class="budget-section">
+                <h3>Дополнительные документы</h3>
+                <div class="documents-section">
+                    <div class="file-upload-area" id="budget-file-upload">
+                        <div class="upload-icon">📁</div>
+                        <p>Перенесите файл с устройства или нажмите на данное поле для добавления файла</p>
+                        <p class="upload-info">Максимальный размер файла: 30 МБ</p>
+                        <p class="upload-formats">Допустимые форматы: jpg, jpeg, png, tiff, pdf, doc, docx, ppt, pptx, xlsx, zip, rar</p>
+                    </div>
+                    
+                    <div class="text-input-section">
+                        <label>Введите текст</label>
+                        <textarea id="budget-additional-text" maxlength="500" placeholder="Введите текст"></textarea>
+                        <div class="char-counter">500</div>
+                    </div>
+                    
+                    <button class="add-btn">Добавить</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="requirements-section" class="card section-content" style="display: none;">
+            <div class="card-header">
+                <h2>Требования к участнику</h2>
+                <div class="status">Заполнено 0%</div>
+            </div>
+            <p>Раздел в разработке...</p>
+        </div>
+
+        <div id="recipient-section" class="card section-content" style="display: none;">
+            <div class="card-header">
+                <h2>Данные получателя</h2>
+                <div class="status">Заполнено 0%</div>
+            </div>
+            <p>Раздел в разработке...</p>
+        </div>
+
+        <div id="submission-section" class="card section-content" style="display: none;">
+            <div class="card-header">
+                <h2>Подача заявки</h2>
+                <div class="status">Заполнено 0%</div>
+            </div>
+            <p>Раздел в разработке...</p>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="footer">
+    © Сервис поддержки мер финансовой государственной поддержки
+</div>
+
+<!-- Кнопки сохранения и очистки всех настроек -->
+<div class="save-all-container">
+    <button class="save-all-btn" onclick="saveAllSettings()">
+        <span class="icon">✨</span>
+        <span>Сохранить все настройки</span>
+    </button>
+    <button class="clear-folders-btn" onclick="clearAllFolders()">
+        <span class="icon">🗑️</span>
+        <span>Очистить сохраненные каталоги</span>
+    </button>
+</div>
+
+<script>
+// Функция для переключения секций
+function showSection(sectionName) {
+    // Скрываем все секции
+    document.querySelectorAll('.section-content').forEach(section => {
+        section.style.display = 'none';
+    });
+    
+    // Убираем активный класс со всех пунктов меню
+    document.querySelectorAll('.sidebar li').forEach(li => {
+        li.classList.remove('active');
+    });
+    
+    // Показываем выбранную секцию
+    const targetSection = document.getElementById(sectionName + '-section');
+    if (targetSection) {
+        targetSection.style.display = 'block';
+    }
+    
+    // Добавляем активный класс к выбранному пункту меню
+    const menuItems = document.querySelectorAll('.sidebar li');
+    const sectionMap = {
+        'reference': 0,
+        'project': 1,
+        'applicant': 2,
+        'plan': 3,
+        'budget': 4,
+        'requirements': 5,
+        'recipient': 6,
+        'submission': 7
+    };
+    
+    if (sectionMap[sectionName] !== undefined) {
+        menuItems[sectionMap[sectionName]].classList.add('active');
+    }
+}
+
+// Функция сохранения поля
+function saveField(fieldId) {
+    const field = document.getElementById(fieldId);
+    if (field) {
+        let value;
+        
+        // Определяем тип поля для получения значения
+        if (field.tagName === 'INPUT' || field.tagName === 'TEXTAREA') {
+            if (field.type === 'checkbox') {
+                // Специальная обработка для разных checkbox
+                if (field.id === 'consent-to-publish') {
+                    value = field.checked ? 'Даю согласие на публикацию информации в сети "Интернет"' : 'Согласие не дано';
+                } else if (field.id === 'no-tax-debt') {
+                    value = field.checked ? 'Подтверждаю отсутствие задолженности по налогам' : 'Не подтверждено';
+                } else if (field.id === 'chief-accountant') {
+                    value = field.checked ? 'Главный бухгалтер' : 'Не указано';
+                } else if (field.id === 'sole-executive-body') {
+                    value = field.checked ? 'Единоличный исполнительный орган' : 'Не указано';
+                } else if (field.id === 'collegial-management-body-members') {
+                    value = field.checked ? 'Члены коллегиального органа управления' : 'Не указано';
+                } else if (field.id === 'no-patronymic') {
+                    value = field.checked ? 'Нет отчества' : 'Есть отчество';
+                } else {
+                    value = field.checked ? 'Да' : 'Нет';
+                }
+            } else {
+                value = field.value;
+            }
+        } else if (field.tagName === 'SELECT') {
+            value = field.options[field.selectedIndex]?.text || field.value;
+        } else if (field.classList.contains('file-block')) {
+            // Для блоков выбора каталогов
+            value = field.dataset.folderPath || block.innerText;
+        }
+        
+        // Для бюджетных полей сохраняем даже пустые значения
+        if (value || fieldId.startsWith('expense-name-') || fieldId.startsWith('unit-cost-') || 
+            fieldId.startsWith('unit-quantity-') || fieldId.startsWith('total-cost-') ||
+            fieldId.startsWith('raised-funds-') || fieldId.startsWith('own-funds-') ||
+            fieldId.startsWith('requested-amount-')) {
+            localStorage.setItem(fieldId, value || '');
+            
+            // Показать уведомление об успешном сохранении (только для непустых значений)
+            if (value) {
+                showNotification('Данные сохранены', 'success');
+            }
+            
+            // Обновить статус заполнения
+            updateProgress();
+        }
+    }
+}
+
+// Функция копирования контактных данных
+function copyContactData() {
+    const legalAddress = document.getElementById('legal-address').value;
+    const fio = document.getElementById('contact-fio').value;
+    const position = document.getElementById('contact-position').value;
+    const phone = document.getElementById('contact-phone').value;
+    const email = document.getElementById('contact-email').value;
+    
+    let contactInfo = '';
+    
+    if (legalAddress) {
+        contactInfo += `Адрес для направления юридически значимых сообщений: ${legalAddress}\n\n`;
+    }
+    
+    if (fio) {
+        contactInfo += `ФИО: ${fio}\n`;
+    }
+    
+    if (position) {
+        contactInfo += `Должность: ${position}\n`;
+    }
+    
+    if (phone) {
+        contactInfo += `Телефон: ${phone}\n`;
+    }
+    
+    if (email) {
+        contactInfo += `Адрес электронной почты: ${email}\n`;
+    }
+    
+    if (contactInfo) {
+        navigator.clipboard.writeText(contactInfo).then(() => {
+            showNotification('Контактные данные скопированы', 'info');
+        }).catch(err => {
+            // Fallback для старых браузеров
+            const textArea = document.createElement('textarea');
+            textArea.value = contactInfo;
+            document.body.appendChild(textArea);
+            textArea.select();
+            document.execCommand('copy');
+            document.body.removeChild(textArea);
+            showNotification('Контактные данные скопированы', 'info');
+        });
+    } else {
+        showNotification('Нет данных для копирования', 'error');
+    }
+}
+
+// Функция копирования в буфер обмена
+function copyField(fieldId) {
+    const field = document.getElementById(fieldId);
+    if (field) {
+        let value;
+        
+        // Определяем тип поля для получения значения
+        if (field.tagName === 'INPUT' || field.tagName === 'TEXTAREA') {
+            if (field.type === 'checkbox') {
+                // Специальная обработка для разных checkbox
+                if (field.id === 'consent-to-publish') {
+                    value = field.checked ? 'Даю согласие на публикацию информации в сети "Интернет"' : 'Согласие не дано';
+                } else if (field.id === 'no-tax-debt') {
+                    value = field.checked ? 'Подтверждаю отсутствие задолженности по налогам' : 'Не подтверждено';
+                } else if (field.id === 'chief-accountant') {
+                    value = field.checked ? 'Главный бухгалтер' : 'Не указано';
+                } else if (field.id === 'sole-executive-body') {
+                    value = field.checked ? 'Единоличный исполнительный орган' : 'Не указано';
+                } else if (field.id === 'collegial-management-body-members') {
+                    value = field.checked ? 'Члены коллегиального органа управления' : 'Не указано';
+                } else if (field.id === 'no-patronymic') {
+                    value = field.checked ? 'Нет отчества' : 'Есть отчество';
+                } else {
+                    value = field.checked ? 'Да' : 'Нет';
+                }
+            } else {
+                value = field.value;
+            }
+        } else if (field.tagName === 'SELECT') {
+            value = field.options[field.selectedIndex]?.text || field.value;
+        } else if (field.classList.contains('file-block')) {
+            // Для блоков выбора каталогов
+            value = field.dataset.folderPath || field.innerText;
+        }
+        
+        if (value) {
+            // Копирование в буфер обмена
+            navigator.clipboard.writeText(value).then(() => {
+                showNotification('Скопировано в буфер обмена', 'info');
+            }).catch(err => {
+                // Fallback для старых браузеров
+                const textArea = document.createElement('textarea');
+                textArea.value = value;
+                document.body.appendChild(textArea);
+                textArea.select();
+                document.execCommand('copy');
+                document.body.removeChild(textArea);
+                showNotification('Скопировано в буфер обмена', 'info');
+            });
+        }
+    }
+}
+
+// Функция показа уведомлений
+function showNotification(message, type) {
+    const notification = document.createElement('div');
+    notification.className = `notification ${type}`;
+    notification.textContent = message;
+    notification.style.cssText = `
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        padding: 12px 20px;
+        border-radius: 4px;
+        color: white;
+        font-size: 14px;
+        z-index: 10000;
+        animation: slideIn 0.3s ease;
+    `;
+    
+    if (type === 'success') {
+        notification.style.background = '#28a745';
+    } else if (type === 'info') {
+        notification.style.background = '#17a2b8';
+    } else if (type === 'error') {
+        notification.style.background = '#dc3545';
+    }
+    
+    document.body.appendChild(notification);
+    
+    setTimeout(() => {
+        notification.style.animation = 'slideOut 0.3s ease';
+        setTimeout(() => {
+            document.body.removeChild(notification);
+        }, 300);
+    }, 3000);
+}
+
+// Функция обновления прогресса
+function updateProgress() {
+    const currentSection = document.querySelector('.section-content:not([style*="display: none"])');
+    if (!currentSection) return;
+    
+    const inputs = currentSection.querySelectorAll('input, textarea');
+    const filledInputs = Array.from(inputs).filter(input => input.value.trim() !== '');
+    const progress = Math.round((filledInputs.length / inputs.length) * 100);
+    
+    const statusElement = currentSection.querySelector('.status');
+    if (statusElement) {
+        statusElement.textContent = `Заполнено ${progress}%`;
+    }
+}
+
+// Функция загрузки бюджетных данных
+function loadBudgetData() {
+    console.log('Начинаю загрузку бюджетных данных...');
+    
+    // Собираем все сохраненные ключи бюджетных полей
+    const budgetKeys = [];
+    const maxRowIndex = -1;
+    
+    // Сначала выводим все ключи из localStorage для отладки
+    console.log('Все ключи в localStorage:');
+    for (let i = 0; i < localStorage.length; i++) {
+        const key = localStorage.key(i);
+        console.log(`  ${key}: ${localStorage.getItem(key)}`);
+        
+        if (key && (key.startsWith('expense-name-') || key.startsWith('unit-cost-') || 
+                    key.startsWith('unit-quantity-') || key.startsWith('total-cost-') ||
+                    key.startsWith('raised-funds-') || key.startsWith('own-funds-') ||
+                    key.startsWith('requested-amount-'))) {
+            budgetKeys.push(key);
+            // Определяем максимальный индекс строки
+            const match = key.match(/-(\d+)$/);
+            if (match) {
+                const rowIndex = parseInt(match[1]);
+                if (rowIndex > maxRowIndex) {
+                    maxRowIndex = rowIndex;
+                }
+            }
+        }
+    }
+    
+    console.log(`Найдено бюджетных полей: ${budgetKeys.length}`);
+    console.log(`Максимальный индекс строки: ${maxRowIndex}`);
+    
+    // Если есть сохраненные бюджетные данные, восстанавливаем таблицу
+    if (budgetKeys.length > 0) {
+        const tableBody = document.getElementById('funds-table-body');
+        if (tableBody) {
+            console.log('Найдена таблица бюджета, начинаю восстановление...');
+            
+            // Очищаем таблицу
+            tableBody.innerHTML = '';
+            
+            // Добавляем строки для всех сохраненных индексов
+            console.log(`Добавляю ${maxRowIndex + 1} строк в таблицу...`);
+            for (let i = 0; i <= maxRowIndex; i++) {
+                console.log(`Добавляю строку ${i}`);
+                addFundRow();
+            }
+            
+            // Восстанавливаем значения
+            setTimeout(() => {
+                console.log('Начинаю восстановление значений...');
+                budgetKeys.forEach(key => {
+                    const value = localStorage.getItem(key);
+                    const input = document.getElementById(key);
+                    if (input) {
+                        // Восстанавливаем все значения, включая пустые
+                        input.value = value || '';
+                        console.log(`✓ Восстановлено поле бюджета: ${key} = "${value}"`);
+                        
+                        // Вызываем функции расчета для обновления зависимых полей
+                        const match = key.match(/-(\d+)$/);
+                        if (match) {
+                            const rowIndex = parseInt(match[1]);
+                            if (key.startsWith('unit-cost-') || key.startsWith('unit-quantity-')) {
+                                calculateTotalCost(rowIndex);
+                            } else if (key.startsWith('raised-funds-') || key.startsWith('own-funds-')) {
+                                calculateRequestedAmount(rowIndex);
+                            }
+                        }
+                    } else {
+                        console.log(`✗ Не найден элемент для ключа: ${key}`);
+                    }
+                });
+                
+                // Обновляем сводку после загрузки всех данных
+                updateBudgetSummary();
+                console.log(`✅ Загружено ${budgetKeys.length} бюджетных полей`);
+            }, 100);
+        } else {
+            console.log('❌ Таблица бюджета не найдена!');
+        }
+    } else {
+        console.log('❌ Сохраненных бюджетных данных не найдено');
+    }
+    
+    // Загружаем дополнительный текст
+    const additionalText = document.getElementById('budget-additional-text');
+    const charCounter = document.querySelector('.char-counter');
+    if (additionalText) {
+        const savedText = localStorage.getItem('budget-additional-text');
+        if (savedText) {
+            additionalText.value = savedText;
+            if (charCounter) {
+                const remaining = 500 - savedText.length;
+                charCounter.textContent = remaining;
+                if (remaining < 50) {
+                    charCounter.style.color = '#dc3545';
+                } else {
+                    charCounter.style.color = '#999';
+                }
+            }
+            console.log(`✅ Восстановлен дополнительный текст: "${savedText}"`);
+        } else {
+            console.log('❌ Дополнительный текст не найден');
+        }
+    }
+}
+
+// Функция загрузки сохраненных данных
+function loadSavedData() {
+    // Загрузка данных для полей ввода
+    const allInputs = document.querySelectorAll('input, textarea');
+    allInputs.forEach(input => {
+        if (input.id) {
+            const savedValue = localStorage.getItem(input.id);
+            if (savedValue) {
+                if (input.type === 'checkbox') {
+                    // Специальная обработка для разных checkbox
+                    if (input.id === 'consent-to-publish') {
+                        input.checked = savedValue === 'Даю согласие на публикацию информации в сети "Интернет"';
+                    } else if (input.id === 'no-tax-debt') {
+                        input.checked = savedValue === 'Подтверждаю отсутствие задолженности по налогам';
+                    } else if (input.id === 'chief-accountant') {
+                        input.checked = savedValue === 'Главный бухгалтер';
+                    } else if (input.id === 'sole-executive-body') {
+                        input.checked = savedValue === 'Единоличный исполнительный орган';
+                    } else if (input.id === 'collegial-management-body-members') {
+                        input.checked = savedValue === 'Члены коллегиального органа управления';
+                    } else if (input.id === 'no-patronymic') {
+                        input.checked = savedValue === 'Нет отчества';
+                    } else {
+                        input.checked = savedValue === 'Да';
+                    }
+                } else {
+                    input.value = savedValue;
+                }
+            }
+        }
+    });
+    
+    // Загрузка данных для select
+    const allSelects = document.querySelectorAll('select');
+    allSelects.forEach(select => {
+        if (select.id) {
+            const savedValue = localStorage.getItem(select.id);
+            if (savedValue) {
+                // Ищем опцию по тексту или значению
+                for (let i = 0; i < select.options.length; i++) {
+                    if (select.options[i].text === savedValue || select.options[i].value === savedValue) {
+                        select.selectedIndex = i;
+                        break;
+                    }
+                }
+            }
+        }
+    });
+    
+    // Загрузка данных для блоков выбора каталогов
+    const allFileBlocks = document.querySelectorAll('.file-block');
+    allFileBlocks.forEach(block => {
+        if (block.id) {
+            const savedValue = localStorage.getItem(block.id);
+            if (savedValue) {
+                // Всегда отображаем как каталог
+                const folderName = savedValue.split('\\').pop() || savedValue.split('/').pop() || savedValue;
+                block.innerText = "Каталог выбран: " + folderName;
+                block.dataset.folderPath = savedValue;
+                block.title = "Полный путь: " + savedValue;
+            }
+        }
+    });
+    
+    // Загрузка бюджетных данных
+    loadBudgetData();
+    
+    // Обновить прогресс после загрузки данных
+    updateProgress();
+}
+
+// Функция сохранения всех полей контактов
+function saveContactFields() {
+    const contactFields = ['legal-address', 'contact-fio', 'contact-position', 'contact-phone', 'contact-email'];
+    
+    contactFields.forEach(fieldId => {
+        const field = document.getElementById(fieldId);
+        if (field && field.value) {
+            localStorage.setItem(fieldId, field.value);
+        }
+    });
+    
+    showNotification('Контактные данные сохранены', 'success');
+    updateProgress();
+}
+
+// Функция выбора каталога
+function selectFolder(blockId) {
+    const block = document.getElementById(blockId);
+    if (!block) return;
+    
+    // Показываем уведомление о начале выбора
+    showNotification('Выбор каталога для: ' + block.previousElementSibling.textContent, 'info');
+    
+    // Проверяем, есть ли уже выбранный каталог
+    if (block.dataset.folderPath && block.dataset.folderPath !== block.innerText) {
+        // Если каталог уже выбран, открываем проводник с этим каталогом
+        if (window.api && window.api.openInExplorer) {
+            window.api.openInExplorer(block.dataset.folderPath).then(result => {
+                if (result.success) {
+                    showNotification('Проводник открыт с каталогом: ' + block.dataset.folderPath, 'success');
+                } else {
+                    showNotification('Ошибка открытия проводника: ' + result.error, 'error');
+                }
+            });
+        } else {
+            // Fallback - используем File System Access API
+            if ('showDirectoryPicker' in window) {
+                showDirectoryPicker({
+                    mode: 'read',
+                    startIn: undefined
+                }).then(dirHandle => {
+                    const newPath = dirHandle.name;
+                    block.innerText = "Каталог выбран: " + newPath;
+                    block.dataset.folderPath = newPath;
+                    block.title = "Полный путь: " + newPath;
+                    showNotification('Каталог успешно выбран: ' + newPath, 'success');
+                    updateProgress();
+                    
+                    // Сохраняем немедленно
+                    localStorage.setItem(blockId, newPath);
+                }).catch(err => {
+                    if (err.name !== 'AbortError') {
+                        console.log('Ошибка выбора каталога:', err);
+                        showNotification('Ошибка выбора каталога', 'error');
+                    } else {
+                        console.log('Выбор каталога отменен');
+                    }
+                });
+            } else {
+                // Fallback - используем input с атрибутом webkitdirectory
+                const input = document.createElement('input');
+                input.type = "file";
+                input.webkitdirectory = true;
+                input.multiple = true;
+                input.onchange = () => {
+                    if(input.files.length > 0) {
+                        const firstFile = input.files[0];
+                        const pathParts = firstFile.webkitRelativePath.split('/');
+                        const folderName = pathParts[0];
+                        
+                        block.innerText = "Каталог выбран: " + folderName;
+                        block.dataset.folderPath = folderName;
+                        block.title = "Полный путь: " + folderName;
+                        showNotification('Каталог успешно выбран: ' + folderName, 'success');
+                        updateProgress();
+                        
+                        localStorage.setItem(blockId, folderName);
+                    }
+                };
+                input.click();
+            }
+        }
+    } else {
+        // Если каталог не выбран, открываем диалог выбора каталога
+        if (window.api && window.api.openFolderDialog) {
+            window.api.openFolderDialog().then(result => {
+                if (!result.canceled && result.filePaths.length > 0) {
+                    const folderPath = result.filePaths[0];
+                    const folderName = folderPath.split('\\').pop() || folderPath.split('/').pop();
+                    
+                    block.innerText = "Каталог выбран: " + folderName;
+                    block.dataset.folderPath = folderPath;
+                    block.title = "Полный путь: " + folderPath;
+                    showNotification('Каталог успешно выбран: ' + folderName, 'success');
+                    updateProgress();
+                    
+                    localStorage.setItem(blockId, folderPath);
+                }
+            }).catch(err => {
+                console.log('Ошибка выбора каталога:', err);
+                showNotification('Ошибка выбора каталога', 'error');
+            });
+        } else {
+            // Fallback - используем input с атрибутом webkitdirectory
+            const input = document.createElement('input');
+            input.type = "file";
+            input.webkitdirectory = true;
+            input.multiple = true;
+            input.onchange = () => {
+                if(input.files.length > 0) {
+                    const firstFile = input.files[0];
+                    const pathParts = firstFile.webkitRelativePath.split('/');
+                    const folderName = pathParts[0];
+                    
+                    block.innerText = "Каталог выбран: " + folderName;
+                    block.dataset.folderPath = folderName;
+                    block.title = "Полный путь: " + folderName;
+                    showNotification('Каталог успешно выбран: ' + folderName, 'success');
+                    updateProgress();
+                    
+                    localStorage.setItem(blockId, folderName);
+                }
+            };
+            input.click();
+        }
+    }
+}
+
+// Обработка выбора каталогов
+document.querySelectorAll('.file-block').forEach(block => {
+    block.addEventListener('dragover', e => {
+        e.preventDefault();
+        block.classList.add('dragover');
+    });
+
+    block.addEventListener('dragleave', () => {
+        block.classList.remove('dragover');
+    });
+
+    block.addEventListener('drop', e => {
+        e.preventDefault();
+        block.classList.remove('dragover');
+        
+        // Проверяем, что перетаскивают каталоги
+        if(e.dataTransfer.items && e.dataTransfer.items.length > 0) {
+            let hasDirectories = false;
+            
+            for(let i = 0; i < e.dataTransfer.items.length; i++) {
+                const item = e.dataTransfer.items[i];
+                if(item.kind === 'file') {
+                    const entry = item.webkitGetAsEntry();
+                    if(entry && entry.isDirectory) {
+                        hasDirectories = true;
+                        block.innerText = "Каталог выбран: " + entry.name;
+                        block.dataset.folderPath = entry.name;
+                        block.title = "Полный путь: " + entry.name;
+                        showNotification('Каталог успешно добавлен', 'success');
+                        updateProgress();
+                        
+                        // Сохраняем немедленно
+                        localStorage.setItem(block.id, entry.name);
+                        break;
+                    }
+                }
+            }
+            
+            if(!hasDirectories && e.dataTransfer.files.length > 0) {
+                // Если перетаскивают файлы, берем директорию из первого файла
+                const firstFile = e.dataTransfer.files[0];
+                const pathParts = firstFile.webkitRelativePath ? firstFile.webkitRelativePath.split('/') : [];
+                if (pathParts.length > 1) {
+                    const folderName = pathParts[0];
+                    block.innerText = "Каталог выбран: " + folderName;
+                    block.dataset.folderPath = folderName;
+                    block.title = "Полный путь: " + folderName;
+                    showNotification('Каталог успешно добавлен', 'success');
+                    updateProgress();
+                    
+                    localStorage.setItem(block.id, folderName);
+                } else {
+                    showNotification('Пожалуйста, перетащите каталог, а не файл', 'error');
+                }
+            }
+        }
+    });
+
+    block.addEventListener('click', () => {
+        if(block.id) {
+            selectFolder(block.id);
+        }
+    });
+});
+
+// Добавление CSS анимаций для уведомлений
+const style = document.createElement('style');
+style.textContent = `
+    @keyframes slideIn {
+        from {
+            transform: translateX(100%);
+            opacity: 0;
+        }
+        to {
+            transform: translateX(0);
+            opacity: 1;
+        }
+    }
+    
+    @keyframes slideOut {
+        from {
+            transform: translateX(0);
+            opacity: 1;
+        }
+        to {
+            transform: translateX(100%);
+            opacity: 0;
+        }
+    }
+`;
+document.head.appendChild(style);
+
+// Загрузка сохраненных данных при инициализации
+document.addEventListener('DOMContentLoaded', function() {
+    console.log('Начинаю загрузку данных...');
+    
+    // Сначала загружаем все сохраненные данные
+    loadSavedData();
+    
+    // Инициализация загрузки файлов для бюджетной секции
+    const fileUploadArea = document.getElementById('budget-file-upload');
+    const additionalText = document.getElementById('budget-additional-text');
+    const charCounter = document.querySelector('.char-counter');
+    
+    if (fileUploadArea) {
+        fileUploadArea.addEventListener('click', function() {
+            const input = document.createElement('input');
+            input.type = 'file';
+            input.multiple = true;
+            input.accept = '.jpg,.jpeg,.png,.tiff,.pdf,.doc,.docx,.ppt,.pptx,.xlsx,.zip,.rar';
+            
+            input.addEventListener('change', function(e) {
+                const files = Array.from(e.target.files);
+                const maxSize = 30 * 1024 * 1024; // 30 МБ
+                
+                const validFiles = files.filter(file => {
+                    if (file.size > maxSize) {
+                        showNotification(`Файл ${file.name} превышает максимальный размер 30 МБ`, 'error');
+                        return false;
+                    }
+                    return true;
+                });
+                
+                if (validFiles.length > 0) {
+                    showNotification(`Загружено ${validFiles.length} файлов`, 'success');
+                    // Здесь можно добавить логику для отображения загруженных файлов
+                }
+            });
+            
+            input.click();
+        });
+        
+        // Drag and drop
+        fileUploadArea.addEventListener('dragover', function(e) {
+            e.preventDefault();
+            this.style.background = '#f0f8ff';
+        });
+        
+        fileUploadArea.addEventListener('dragleave', function(e) {
+            e.preventDefault();
+            this.style.background = 'white';
+        });
+        
+        fileUploadArea.addEventListener('drop', function(e) {
+            e.preventDefault();
+            this.style.background = 'white';
+            
+            const files = Array.from(e.dataTransfer.files);
+            const maxSize = 30 * 1024 * 1024; // 30 МБ
+            
+            const validFiles = files.filter(file => {
+                if (file.size > maxSize) {
+                    showNotification(`Файл ${file.name} превышает максимальный размер 30 МБ`, 'error');
+                    return false;
+                }
+                return true;
+            });
+            
+            if (validFiles.length > 0) {
+                showNotification(`Загружено ${validFiles.length} файлов`, 'success');
+            }
+        });
+    }
+    
+    // Счетчик символов для текстового поля
+    if (additionalText && charCounter) {
+        additionalText.addEventListener('input', function() {
+            const remaining = 500 - this.value.length;
+            charCounter.textContent = remaining;
+            
+            if (remaining < 50) {
+                charCounter.style.color = '#dc3545';
+            } else {
+                charCounter.style.color = '#999';
+            }
+            
+            saveField('budget-additional-text');
+        });
+        
+        // Загрузка сохраненного текста уже происходит в loadBudgetData()
+    }
+    
+    // Добавляем одну пустую строку при загрузке страницы (ТОЛЬКО если нет сохраненных данных)
+    setTimeout(() => {
+        const tableBody = document.getElementById('funds-table-body');
+        if (tableBody && tableBody.children.length === 0) {
+            console.log('Добавляю пустую строку в таблицу бюджета');
+            addFundRow();
+        } else {
+            console.log(`В таблице бюджета уже ${tableBody ? tableBody.children.length : 0} строк`);
+        }
+    }, 200);
+});
+
+// Отслеживание изменений в полях для обновления прогресса
+document.addEventListener('input', updateProgress);
+
+// Функция очистки всех сохраненных каталогов
+function clearAllFolders() {
+    const allFileBlocks = document.querySelectorAll('.file-block');
+    let clearedCount = 0;
+    
+    // Очищаем все блоки выбора каталогов
+    allFileBlocks.forEach(block => {
+        if (block.id) {
+            // Удаляем из localStorage
+            localStorage.removeItem(block.id);
+            
+            // Сбрасываем отображение
+            block.innerText = "нажмите для выбора";
+            block.dataset.folderPath = "";
+            block.title = "";
+            
+            clearedCount++;
+        }
+    });
+    
+    // Очищаем бюджетные данные
+    const budgetKeys = [];
+    for (let i = 0; i < localStorage.length; i++) {
+        const key = localStorage.key(i);
+        if (key && (key.startsWith('expense-name-') || key.startsWith('unit-cost-') || 
+                    key.startsWith('unit-quantity-') || key.startsWith('total-cost-') ||
+                    key.startsWith('raised-funds-') || key.startsWith('own-funds-') ||
+                    key.startsWith('requested-amount-') || key === 'budget-additional-text')) {
+            budgetKeys.push(key);
+        }
+    }
+    
+    // Удаляем бюджетные данные из localStorage
+    budgetKeys.forEach(key => {
+        localStorage.removeItem(key);
+        clearedCount++;
+    });
+    
+    // Очищаем таблицу бюджета
+    const tableBody = document.getElementById('funds-table-body');
+    if (tableBody) {
+        tableBody.innerHTML = '';
+        // Добавляем одну пустую строку
+        addFundRow();
+    }
+    
+    // Очищаем текстовое поле
+    const additionalText = document.getElementById('budget-additional-text');
+    if (additionalText) {
+        additionalText.value = '';
+        const charCounter = document.querySelector('.char-counter');
+        if (charCounter) {
+            charCounter.textContent = '500';
+            charCounter.style.color = '#999';
+        }
+    }
+    
+    // Сбрасываем сводку по бюджету
+    updateBudgetSummary();
+    
+    // Показываем уведомление о результате
+    if (clearedCount > 0) {
+        showNotification(`🗑️ Очищено ${clearedCount} полей и каталогов!`, 'success');
+        
+        // Обновляем прогресс для всех секций
+        updateAllSectionsProgress();
+    } else {
+        showNotification('⚠️ Нет сохраненных данных для очистки', 'info');
+    }
+}
+
+// Функция сохранения всех настроек
+function saveAllSettings() {
+    console.log('🔄 Начинаю сохранение всех настроек...');
+    
+    const allInputs = document.querySelectorAll('input, textarea');
+    const allFileBlocks = document.querySelectorAll('.file-block');
+    let savedCount = 0;
+    let totalFields = allInputs.length + allFileBlocks.length;
+    
+    console.log(`Найдено полей для сохранения: ${allInputs.length}`);
+    console.log(`Найдено блоков файлов: ${allFileBlocks.length}`);
+    
+    // Сохраняем все текстовые поля и поля ввода (включая бюджетные)
+    allInputs.forEach(input => {
+        if (input.id) {
+            // ВСЕГДА сохраняем бюджетные поля, даже если они пустые
+            if (input.id.startsWith('expense-name-') || input.id.startsWith('unit-cost-') || 
+                input.id.startsWith('unit-quantity-') || input.id.startsWith('total-cost-') ||
+                input.id.startsWith('raised-funds-') || input.id.startsWith('own-funds-') ||
+                input.id.startsWith('requested-amount-')) {
+                localStorage.setItem(input.id, input.value);
+                savedCount++;
+                console.log(`💾 Сохранено поле бюджета: ${input.id} = "${input.value}"`);
+            } 
+            // Сохраняем другие поля только если они не пустые
+            else if (input.value.trim()) {
+                localStorage.setItem(input.id, input.value);
+                savedCount++;
+                console.log(`💾 Сохранено поле: ${input.id} = "${input.value}"`);
+            }
+        }
+    });
+    
+    // Дополнительно сохраняем все бюджетные поля из localStorage на случай, если они не в DOM
+    console.log('Проверяю дополнительные бюджетные поля в localStorage...');
+    for (let i = 0; i < localStorage.length; i++) {
+        const key = localStorage.key(i);
+        if (key && (key.startsWith('expense-name-') || key.startsWith('unit-cost-') || 
+                    key.startsWith('unit-quantity-') || key.startsWith('total-cost-') ||
+                    key.startsWith('raised-funds-') || key.startsWith('own-funds-') ||
+                    key.startsWith('requested-amount-'))) {
+            // Проверяем, есть ли это поле в DOM
+            const input = document.getElementById(key);
+            if (!input) {
+                // Если поля нет в DOM, но оно есть в localStorage, оставляем его как есть
+                savedCount++;
+                console.log(`📋 Поле бюджета найдено в localStorage: ${key} = "${localStorage.getItem(key)}"`);
+            }
+        }
+    }
+    
+    // Сохраняем все выбранные каталоги
+    allFileBlocks.forEach(block => {
+        if (block.id && block.dataset.folderPath) {
+            localStorage.setItem(block.id, block.dataset.folderPath);
+            savedCount++;
+            console.log(`💾 Сохранен каталог: ${block.id} = "${block.dataset.folderPath}"`);
+        }
+    });
+    
+    console.log(`✅ Сохранение завершено. Всего сохранено: ${savedCount} полей`);
+    
+    // Показываем уведомление о результате
+    if (savedCount > 0) {
+        showNotification(`✅ Успешно сохранено ${savedCount} настроек!`, 'success');
+        
+        // Добавляем конфетти-эффект для позитивных эмоций
+        createConfetti();
+        
+        // Обновляем прогресс для всех секций
+        updateAllSectionsProgress();
+    } else {
+        showNotification('⚠️ Нет данных для сохранения', 'info');
+    }
+}
+
+// Функция обновления прогресса для всех секций
+function updateAllSectionsProgress() {
+    document.querySelectorAll('.section-content').forEach(section => {
+        const inputs = section.querySelectorAll('input, textarea');
+        const filledInputs = Array.from(inputs).filter(input => input.value.trim() !== '');
+        const progress = Math.round((filledInputs.length / inputs.length) * 100);
+        
+        const statusElement = section.querySelector('.status');
+        if (statusElement) {
+            statusElement.textContent = `Заполнено ${progress}%`;
+        }
+    });
+}
+
+// Функция создания конфетти-эффекта
+function createConfetti() {
+    const colors = ['#28a745', '#20c997', '#17a2b8', '#ffc107', '#fd7e14'];
+    const confettiCount = 50;
+    
+    for (let i = 0; i < confettiCount; i++) {
+        setTimeout(() => {
+            const confetti = document.createElement('div');
+            confetti.style.cssText = `
+                position: fixed;
+                width: 10px;
+                height: 10px;
+                background: ${colors[Math.floor(Math.random() * colors.length)]};
+                left: ${Math.random() * 100}%;
+                top: -10px;
+                opacity: 0.8;
+                border-radius: 50%;
+                pointer-events: none;
+                z-index: 10000;
+                animation: confetti-fall 3s ease-out forwards;
+            `;
+            
+            document.body.appendChild(confetti);
+            
+            setTimeout(() => {
+                document.body.removeChild(confetti);
+            }, 3000);
+        }, i * 30);
+    }
+    
+    // Добавляем CSS анимацию для конфетти
+    if (!document.getElementById('confetti-style')) {
+        const confettiStyle = document.createElement('style');
+        confettiStyle.id = 'confetti-style';
+        confettiStyle.textContent = `
+            @keyframes confetti-fall {
+                0% {
+                    transform: translateY(0) rotate(0deg);
+                    opacity: 0.8;
+                }
+                100% {
+                    transform: translateY(100vh) rotate(720deg);
+                    opacity: 0;
+                }
+            }
+        `;
+        document.head.appendChild(confettiStyle);
+    }
+}
+
+// ================= BUDGET SECTION FUNCTIONALITY =================
+
+// Добавление строки в таблицу запрашиваемых средств
+function addFundRow() {
+    const tableBody = document.getElementById('funds-table-body');
+    const rowCount = tableBody.children.length;
+    const row = document.createElement('tr');
+    
+    row.innerHTML = `
+        <td><input type="text" placeholder="Наименование расходов" id="expense-name-${rowCount}"></td>
+        <td><input type="number" placeholder="0.00" id="unit-cost-${rowCount}" step="0.01" min="0" onchange="calculateTotalCost(${rowCount})"></td>
+        <td><input type="number" placeholder="0" id="unit-quantity-${rowCount}" min="0" onchange="calculateTotalCost(${rowCount})"></td>
+        <td><input type="number" placeholder="0.00" id="total-cost-${rowCount}" step="0.01" min="0" readonly></td>
+        <td><input type="number" placeholder="0.00" id="raised-funds-${rowCount}" step="0.01" min="0" onchange="calculateRequestedAmount(${rowCount})"></td>
+        <td><input type="number" placeholder="0.00" id="own-funds-${rowCount}" step="0.01" min="0" onchange="calculateRequestedAmount(${rowCount})"></td>
+        <td><input type="number" placeholder="0.00" id="requested-amount-${rowCount}" step="0.01" min="0" readonly></td>
+        <td><button type="button" onclick="removeFundRow(this)" style="background: #dc3545; color: white; border: none; padding: 6px 12px; border-radius: 4px; cursor: pointer;">Удалить</button></td>
+    `;
+    
+    tableBody.appendChild(row);
+    
+    // Добавляем обработчики событий для сохранения
+    row.querySelectorAll('input').forEach(input => {
+        input.addEventListener('input', () => saveField(input.id));
+        input.addEventListener('change', () => updateBudgetSummary());
+    });
+    
+    showNotification('Строка добавлена', 'success');
+}
+
+// Удаление строки из таблицы
+function removeFundRow(button) {
+    const row = button.closest('tr');
+    
+    // Удаляем данные строки из localStorage
+    row.querySelectorAll('input').forEach(input => {
+        if (input.id) {
+            localStorage.removeItem(input.id);
+            console.log(`Удалено поле из localStorage: ${input.id}`);
+        }
+    });
+    
+    row.remove();
+    updateBudgetSummary();
+    showNotification('Строка удалена', 'info');
+}
+
+// Расчет общей стоимости
+function calculateTotalCost(rowId) {
+    const unitCost = parseFloat(document.getElementById(`unit-cost-${rowId}`).value) || 0;
+    const quantity = parseFloat(document.getElementById(`unit-quantity-${rowId}`).value) || 0;
+    const totalCost = unitCost * quantity;
+    
+    document.getElementById(`total-cost-${rowId}`).value = totalCost.toFixed(2);
+    calculateRequestedAmount(rowId);
+}
+
+// Расчет запрашиваемой суммы
+function calculateRequestedAmount(rowId) {
+    const totalCost = parseFloat(document.getElementById(`total-cost-${rowId}`).value) || 0;
+    const raisedFunds = parseFloat(document.getElementById(`raised-funds-${rowId}`).value) || 0;
+    const ownFunds = parseFloat(document.getElementById(`own-funds-${rowId}`).value) || 0;
+    const requestedAmount = totalCost - raisedFunds - ownFunds;
+    
+    document.getElementById(`requested-amount-${rowId}`).value = Math.max(0, requestedAmount).toFixed(2);
+    updateBudgetSummary();
+}
+
+// Обновление сводки по бюджету
+function updateBudgetSummary() {
+    const tableBody = document.getElementById('funds-table-body');
+    const rows = tableBody.querySelectorAll('tr');
+    
+    let totalAmount = 0;
+    let totalRaisedFunds = 0;
+    let totalOwnFunds = 0;
+    let totalRequestedAmount = 0;
+    
+    rows.forEach(row => {
+        const inputs = row.querySelectorAll('input');
+        if (inputs.length >= 7) {
+            totalAmount += parseFloat(inputs[3].value) || 0;
+            totalRaisedFunds += parseFloat(inputs[4].value) || 0;
+            totalOwnFunds += parseFloat(inputs[5].value) || 0;
+            totalRequestedAmount += parseFloat(inputs[6].value) || 0;
+        }
+    });
+    
+    const totalCoFinancing = totalRaisedFunds + totalOwnFunds;
+    
+    // Обновляем таблицу распределения средств
+    updateFundsDistribution('Общая сумма', totalAmount);
+    updateFundsDistribution('Софинансирование', totalCoFinancing);
+    updateFundsDistribution('Привлеченные средства', totalRaisedFunds);
+    updateFundsDistribution('Собственные средства', totalOwnFunds);
+    updateFundsDistribution('Запрашиваемая сумма', totalRequestedAmount);
+    
+    // Обновляем карточки
+    updateFundsCards(totalAmount, totalRaisedFunds, totalOwnFunds, totalCoFinancing, totalRequestedAmount);
+}
+
+// Обновление таблицы распределения средств
+function updateFundsDistribution(label, value) {
+    const rows = document.querySelectorAll('.funds-row');
+    rows.forEach(row => {
+        const labelElement = row.querySelector('.funds-label');
+        if (labelElement && labelElement.textContent === label) {
+            const valueElement = row.querySelector('.funds-value');
+            valueElement.textContent = value.toFixed(2);
+        }
+    });
+}
+
+// Обновление карточек со средствами
+function updateFundsCards(totalAmount, raisedFunds, ownFunds, coFinancing, requestedAmount) {
+    const cards = document.querySelectorAll('.fund-card');
+    const cardData = [
+        { title: 'Общая сумма', amount: totalAmount },
+        { title: 'Привлеченные средства', amount: raisedFunds },
+        { title: 'Собственные средства', amount: ownFunds },
+        { title: 'Софинансирование', amount: coFinancing },
+        { title: 'Запрашиваемая сумма', amount: requestedAmount }
+    ];
+    
+    cards.forEach((card, index) => {
+        if (cardData[index]) {
+            const amountElement = card.querySelector('.fund-amount');
+            if (amountElement) {
+                amountElement.textContent = `${cardData[index].amount.toFixed(2)} ₽`;
+            }
+            
+            // Обновляем процент для софинансирования
+            if (cardData[index].title === 'Софинансирование') {
+                const percentageElement = card.querySelector('.fund-percentage');
+                if (percentageElement && totalAmount > 0) {
+                    const percentage = (coFinancing / totalAmount * 100).toFixed(1);
+                    percentageElement.textContent = `${percentage}% от общей суммы`;
+                }
+            }
+        }
+    });
+}
+
+</script>
+
+</body>
+</html>
