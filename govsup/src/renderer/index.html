@@ -463,7 +463,37 @@
                 <h2>Бюджет</h2>
                 <div class="status">Заполнено 0%</div>
             </div>
-            <p>Раздел в разработке...</p>
+            <div class="budget-container">
+
+    <table id="budgetTable" class="budget-table">
+        <thead>
+            <tr>
+                <th>Наименование</th>
+                <th>Цена</th>
+                <th>Кол-во</th>
+                <th>Сумма</th>
+                <th>Привлечённые</th>
+                <th>Собственные</th>
+                <th>Запрашиваемые</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <div class="budget-actions">
+        <button id="addRow" class="add-btn">Добавить строку</button>
+        <button id="saveBudget" class="save-btn">Сохранить бюджет</button>
+        <button id="clearBudget" class="delete-btn">Удалить бюджет</button>
+    </div>
+
+    <div class="budget-summary">
+        <div>Общая сумма: <span id="totalSum">0</span></div>
+        <div>Софинансирование: <span id="totalCofin">0</span></div>
+        <div>Запрашиваемая сумма: <span id="totalRequest">0</span></div>
+    </div>
+
+</div>
         </div>
 
         <div id="requirements-section" class="card section-content" style="display: none;">
@@ -1171,6 +1201,7 @@ function createConfetti() {
     }
 }
 </script>
+<script src="./budget.js"></script>
 
 </body>
 </html>

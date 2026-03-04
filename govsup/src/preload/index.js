@@ -6,7 +6,12 @@ const api = {
   // Функции для работы с файлами и каталогами
   openFileDialog: () => ipcRenderer.invoke('open-file-dialog'),
   openFolderDialog: () => ipcRenderer.invoke('open-folder-dialog'),
-  openInExplorer: (folderPath) => ipcRenderer.invoke('open-in-explorer', folderPath)
+  openInExplorer: (folderPath) => ipcRenderer.invoke('open-in-explorer', folderPath),
+
+  //Бюджет
+  saveBudget: (data) => ipcRenderer.invoke('budget-save', data),
+  loadBudget: () => ipcRenderer.invoke('budget-load'),
+  clearBudget: () => ipcRenderer.invoke('budget-clear')
 }
 
 // Use `contextBridge` APIs to expose Electron APIs to
