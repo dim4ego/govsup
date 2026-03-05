@@ -664,6 +664,37 @@ button:hover{
     color: #0c6aa6;
 }
 
+/* ================= BUDGET TABLE FIELD ACTIONS ================= */
+.budget-table td {
+    position: relative;
+    vertical-align: top;
+    padding: 8px;
+}
+
+.budget-table td .field-actions {
+    margin-top: 5px;
+}
+
+.budget-table .copy-btn {
+    background: #17a2b8;
+    color: white;
+    border: none;
+    padding: 4px 8px;
+    border-radius: 3px;
+    font-size: 11px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.budget-table .copy-btn:hover {
+    background: #138496;
+}
+
+.budget-table .copy-btn:active {
+    transform: translateY(1px);
+}
+
 .budget-summary-cofinancing {
     background: #fff;
     border-radius: 6px;
@@ -1610,6 +1641,37 @@ button:hover{
     font-size: 18px;
     font-weight: 700;
     color: #0c6aa6;
+}
+
+/* ================= BUDGET TABLE FIELD ACTIONS ================= */
+.budget-table td {
+    position: relative;
+    vertical-align: top;
+    padding: 8px;
+}
+
+.budget-table td .field-actions {
+    margin-top: 5px;
+}
+
+.budget-table .copy-btn {
+    background: #17a2b8;
+    color: white;
+    border: none;
+    padding: 4px 8px;
+    border-radius: 3px;
+    font-size: 11px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.budget-table .copy-btn:hover {
+    background: #138496;
+}
+
+.budget-table .copy-btn:active {
+    transform: translateY(1px);
 }
 
 .budget-summary-cofinancing {

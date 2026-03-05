@@ -7,6 +7,44 @@ const budgetFilePath = path.join(userPath, 'budget.json')
 
 const tableBody = document.querySelector("#budgetTable tbody")
 
+function copyBudgetField(button, fieldType) {
+  const row = button.closest('tr')
+  let value = ''
+  
+  switch(fieldType) {
+    case 'name':
+      value = row.querySelector('.name').value
+      break
+    case 'price':
+      value = row.querySelector('.price').value
+      break
+    case 'qty':
+      value = row.querySelector('.qty').value
+      break
+    case 'attracted':
+      value = row.querySelector('.attracted').value
+      break
+    case 'own':
+      value = row.querySelector('.own').value
+      break
+  }
+  
+  navigator.clipboard.writeText(value).then(() => {
+    // Показываем уведомление об успешном копировании
+    const originalText = button.textContent
+    button.textContent = 'Скопировано!'
+    button.style.background = '#28a745'
+    
+    setTimeout(() => {
+      button.textContent = originalText
+      button.style.background = ''
+    }, 1500)
+  }).catch(err => {
+    console.error('Ошибка при копировании:', err)
+    alert('Не удалось скопировать значение')
+  })
+}
+
 function collectData() {
   const rows = []
 
@@ -49,12 +87,37 @@ function addRow(data = {}) {
   const row = document.createElement("tr")
 
   row.innerHTML = `
-    <td><input class="name" value="${data.name || ''}"></td>
-    <td><input class="price" type="number" value="${data.price || 0}"></td>
-    <td><input class="qty" type="number" value="${data.qty || 0}"></td>
+    <td>
+      <input class="name" value="${data.name || ''}">
+      <div class="field-actions">
+        <button class="copy-btn" onclick="copyBudgetField(this, 'name')">Скопировать</button>
+      </div>
+    </td>
+    <td>
+      <input class="price" type="number" value="${data.price || 0}">
+      <div class="field-actions">
+        <button class="copy-btn" onclick="copyBudgetField(this, 'price')">Скопировать</button>
+      </div>
+    </td>
+    <td>
+      <input class="qty" type="number" value="${data.qty || 0}">
+      <div class="field-actions">
+        <button class="copy-btn" onclick="copyBudgetField(this, 'qty')">Скопировать</button>
+      </div>
+    </td>
     <td class="sum">0</td>
-    <td><input class="attracted" type="number" value="${data.attracted || 0}"></td>
-    <td><input class="own" type="number" value="${data.own || 0}"></td>
+    <td>
+      <input class="attracted" type="number" value="${data.attracted || 0}">
+      <div class="field-actions">
+        <button class="copy-btn" onclick="copyBudgetField(this, 'attracted')">Скопировать</button>
+      </div>
+    </td>
+    <td>
+      <input class="own" type="number" value="${data.own || 0}">
+      <div class="field-actions">
+        <button class="copy-btn" onclick="copyBudgetField(this, 'own')">Скопировать</button>
+      </div>
+    </td>
     <td class="request">0</td>
     <td><button class="deleteRow">X</button></td>
   `
