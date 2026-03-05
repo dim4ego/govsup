@@ -571,7 +571,7 @@
 
 
 
-</div>
+
 </div>
 
         </div>
@@ -744,7 +744,87 @@
                 <h2>Данные получателя</h2>
                 <div class="status">Заполнено 0%</div>
             </div>
-            <p>Раздел в разработке...</p>
+            <p class="note">* - поля, обязательные для заполнения</p>
+
+            <div class="form-group">
+                <label>1. Полное наименование юридического лица *</label>
+                <input type="text" placeholder="Введите наименование организации" id="recipient-org-name">
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('recipient-org-name')">Скопировать</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>2. ИНН *</label>
+                <input type="text" placeholder="Введите ИНН" id="recipient-inn">
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('recipient-inn')">Скопировать</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>3. БИК *</label>
+                <input type="text" placeholder="Введите БИК" id="recipient-bik">
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('recipient-bik')">Скопировать</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>4. Наименование банка *</label>
+                <input type="text" placeholder="Введите наименование банка" id="recipient-bank-name">
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('recipient-bank-name')">Скопировать</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>5. Корреспондентский счет *</label>
+                <input type="text" placeholder="Введите корреспондентский счет" id="recipient-correspondent-account">
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('recipient-correspondent-account')">Скопировать</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>6. Расчетный счет *</label>
+                <input type="text" placeholder="Введите расчетный счет" id="recipient-settlement-account">
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('recipient-settlement-account')">Скопировать</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>7. ФИО руководителя *</label>
+                <input type="text" placeholder="Введите ФИО руководителя" id="recipient-director-fio">
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('recipient-director-fio')">Скопировать</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>8. Должность руководителя *</label>
+                <input type="text" placeholder="Введите должность руководителя" id="recipient-director-position">
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('recipient-director-position')">Скопировать</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>9. Контактный телефон *</label>
+                <input type="tel" placeholder="+7 912 345-67-89" id="recipient-phone">
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('recipient-phone')">Скопировать</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>10. Адрес электронной почты *</label>
+                <input type="email" placeholder="Введите адрес электронной почты" id="recipient-email">
+                <div class="field-actions">
+                    <button class="copy-btn" onclick="copyField('recipient-email')">Скопировать</button>
+                </div>
+            </div>
         </div>
 
         <div id="submission-section" class="card section-content" style="display: none;">
